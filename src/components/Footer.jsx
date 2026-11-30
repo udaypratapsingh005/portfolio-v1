@@ -20,7 +20,7 @@ function Footer() {
         <div className="footer-top">
           <a href="#home" className="footer-logo">
           <img
-            src="./public/ups_logo.png"
+            src="/ups_logo.png"
             alt="Uday Pratap Singh Logo"
           />
         </a>
