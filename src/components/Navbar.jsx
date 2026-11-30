@@ -29,12 +29,12 @@ function Navbar() {
 
     // Download resume
     const link = document.createElement("a");
-    link.href = resumeUrl;
-    link.download = "Resume.pdf";
+    link.href = "/uday_pratap_singh_resume.pdf";
+    link.setAttribute("download", "Resume.pdf");
 
     document.body.appendChild(link);
     link.click();
-    document.body.removeChild(link);
+    link.remove();
   };
 
   return (
