@@ -13,10 +13,6 @@ function Journey() {
 
           <div className="why-me-heading">
 
-            <span className="section-label">
-              WHY ME?
-            </span>
-
             <h2>
               why
               <br />

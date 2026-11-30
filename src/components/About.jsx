@@ -1,6 +1,6 @@
 const stats = [
   {
-    value: "06+",
+    value: "03+",
     label: "Projects Built",
   },
   {
@@ -8,7 +8,7 @@ const stats = [
     label: "Development Stack",
   },
   {
-    value: "2026",
+    value: "2025",
     label: "Currently Learning",
   },
 ];

@@ -1,3 +1,4 @@
+
 import { useState } from "react";
 
 const navLinks = [
@@ -15,11 +16,35 @@ function Navbar() {
     setMenuOpen(false);
   };
 
+  // Resume open + download
+  const handleResumeClick = (event) => {
+    event.preventDefault();
+
+    handleNavClick();
+
+    const resumeUrl = "/uday_pratap_singh_resume.pdf";
+
+    // Open resume in a new tab
+    window.open(resumeUrl, "_blank", "noopener,noreferrer");
+
+    // Download resume
+    const link = document.createElement("a");
+    link.href = resumeUrl;
+    link.download = "Resume.pdf";
+
+    document.body.appendChild(link);
+    link.click();
+    document.body.removeChild(link);
+  };
+
   return (
     <header className="navbar">
       <div className="container navbar-container">
         <a href="#home" className="navbar-logo">
-          UDAY PRATAP <span>SINGH</span>
+          <img
+            src="/ups_logo.png"
+            alt="Uday Pratap Singh Logo"
+          />
         </a>
 
         <nav className={`navbar-nav ${menuOpen ? "active" : ""}`}>
@@ -36,11 +61,10 @@ function Navbar() {
 
           <a
             href="/uday_pratap_singh_resume.pdf"
-            download="Resume.pdf"
             className="navbar-resume"
             target="_blank"
-            rel="noreferrer"
-            onClick={handleNavClick}
+            rel="noopener noreferrer"
+            onClick={handleResumeClick}
           >
             Resume ↗
           </a>

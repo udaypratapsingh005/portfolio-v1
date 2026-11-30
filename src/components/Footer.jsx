@@ -19,8 +19,11 @@ function Footer() {
       <div className="container">
         <div className="footer-top">
           <a href="#home" className="footer-logo">
-            UDAY PRATAP <span>SINGH</span>
-          </a>
+          <img
+            src="./public/ups_logo.png"
+            alt="Uday Pratap Singh Logo"
+          />
+        </a>
 
           <p className="footer-tagline">
             Building, learning, and improving.
