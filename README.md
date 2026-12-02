@@ -15,7 +15,8 @@ A modern, dark-themed developer portfolio built with React to showcase my skills
 
 ---
 
-<img width="1362" height="624" alt="image" src="https://github.com/user-attachments/assets/9f9e9bd2-a6bb-46b7-9a27-9035ab86a9b4" />
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/731e39bf-652a-472e-9e4f-df326301e955" />
+
 
 
 ## 👨‍💻 About
