@@ -69,7 +69,7 @@ Visit My Portfolio →
 ### Full Stack Developer
 
 Focused on building practical, responsive web applications with React
-and the MERN stack.
+and the MERN stack......
 
 
 
